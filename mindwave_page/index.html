@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindWave</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <button class="menu-button" type="button" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <a class="logo" href="#top">MindWave</a>
+
+            <nav class="main-nav">
+                <a class="menu-link" href="#about">О нас</a>
+                <a class="menu-link" href="#features">Преимущества</a>
+                <a class="menu-link" href="#use">Применение</a>
+                <a class="menu-link" href="#focus">Фокус</a>
+                <a class="menu-link" href="#price">Прайс</a>
+            </nav>
+
+            <a class="download-button download-link active-transparent" href="#price">Скачать</a>
+        </div>
+
+        <div class="mobile-nav">
+            <a href="#about">О нас</a>
+            <a href="#features">Преимущества</a>
+            <a href="#use">Применение</a>
+            <a href="#focus">Фокус</a>
+            <a href="#price">Прайс</a>
+        </div>
+    </header>
+
+    <main id="top">
+        <section class="hero-section" aria-label="Главный блок MindWave">
+            <div class="content hero-scroll">
+                <div class="hero-map">
+                    <div class="hero-stage">
+                        <img class="hero-graphic" src="statics/hero-arrows.svg" alt="Схема с крабом и направляющими стрелками">
+
+                        <article class="map-note note-left-top">
+                            Изучайте карты других пользователей по. Находите вдохновение, адаптируйте под себя.
+                        </article>
+                        <article class="map-note note-right-top">
+                            ИИ анализирует ваши записи и предлагает продолжение. Раскройте темы глубже!
+                        </article>
+                        <article class="map-note note-left-middle">
+                            Цвета, иконки, эмодзи и стикеры — маркируйте ветки так, как удобно вам, и карта станет ярче.
+                        </article>
+                        <article class="map-note note-right-middle">
+                            Никаких ограничений по числу узлов или размеру полотна. Ваша мысль не знает границ.
+                        </article>
+                        <article class="map-note note-left-bottom">
+                            Готовые структуры для бизнеса, учёбы и личных целей. Готовая карта за минуты.
+                        </article>
+                        <article class="map-note note-right-bottom">
+                            Карты выгружаются сохраняя все цвета и иконки. Идеально для презентаций.
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="content about-section" id="about">
+            <div class="about-top">
+                <div class="about-heading">
+                    <h1>Глубокое обучение<br>через визуальные графы</h1>
+                    <p class="about-mobile-copy">MindWave — это инструмент для тех, кто работает с информацией каждый день.</p>
+                </div>
+
+                <div class="about-picture">
+                    <svg viewBox="0 0 1328 438" preserveAspectRatio="none" aria-hidden="true">
+                        <defs>
+                            <clipPath id="aboutCut">
+                                <path d="M 512 0 H 1312 Q 1328 0 1328 16 V 422 Q 1328 438 1312 438 H 16 Q 0 438 0 422 V 112 Q 0 96 16 96 H 480 Q 496 96 496 80 V 16 Q 496 0 512 0 Z" />
+                            </clipPath>
+                        </defs>
+                        <image href="statics/about-laptop.png" width="1328" height="438" preserveAspectRatio="xMidYMid slice" clip-path="url(#aboutCut)"></image>
+                    </svg>
+                    <img src="statics/about-laptop.png" alt="Интерфейс MindWave на ноутбуке">
+                    <div class="about-cutout-copy">
+                        <p>MindWave — это инструмент для тех, кто работает с информацией каждый день.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-cards">
+                <article class="info-card">
+                    <p>Веб-приложение, которое помогает структурировать знания, готовиться к экзаменам, анализировать проекты и разбираться в сложных темах без потери фокуса.</p>
+                </article>
+                <article class="info-card">
+                    <p>В отличие от обычных инструментов для майндмэппинга, MindWave помогает фиксировать идеи, возвращаться к ним, углубляться и доводить до полного понимания.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="content features-section" id="features">
+            <h2>Каждая функция<br>работает на одну цель</h2>
+            <div class="cards-row feature-cards">
+                <article class="feature-card">
+                    <h3>Структурирование</h3>
+                    <img src="statics/crab-main.png" alt="">
+                    <p>Информация подается в виде интеллект-карты, вы всегда видите общую картину и можете углубляться в нужные разделы в удобном темпе.</p>
+                </article>
+                <article class="feature-card">
+                    <h3>Персонализация</h3>
+                    <img src="statics/crab-simple.png" alt="">
+                    <p>Меняйте цвета, шрифты, темы, добавляйте иконки и изображения. Визуально приятная схема — залог успеха</p>
+                </article>
+                <article class="feature-card">
+                    <h3>Достоверность</h3>
+                    <img src="statics/crab-study.png" alt="">
+                    <p>Прикрепляйте ссылки, цитаты, файлы. Создавайте связи между блоками, чтобы видеть логику и взаимосвязи внутри темы.</p>
+                </article>
+                <article class="feature-card">
+                    <h3>Генерация</h3>
+                    <img src="statics/crab-simple.png" alt="">
+                    <p>Загружайте текст или ссылку — нейросеть выделит ключевые тезисы и построит структуру карты, которую вы сможете доработать под себя.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="content use-section" id="use">
+            <h2>Где MindWave<br>приносит реальную пользу</h2>
+            <div class="use-grid">
+                <article class="use-card">
+                    <img src="statics/crab-simple.png" alt="">
+                    <span>Изучение сложных тем</span>
+                </article>
+                <article class="use-card">
+                    <img src="statics/crab-simple.png" alt="">
+                    <span>Анализ статей и лекций</span>
+                </article>
+                <article class="use-card">
+                    <img src="statics/crab-simple.png" alt="">
+                    <span>Работа над проектами</span>
+                </article>
+                <article class="use-card">
+                    <img src="statics/crab-simple.png" alt="">
+                    <span>Повторение пройденного</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="content focus-section" id="focus">
+            <h2>Как MindWave удерживает<br>ваше внимание</h2>
+            <div class="focus-grid focus-grid-aligned">
+                <div class="focus-cell focus-cell-text-top">
+                    <h3>Это не искусственное торможение.</h3>
+                    <p>Это способ дать мозгу время обработать информацию, прежде чем двигаться дальше. В результате вы не пробегаете глазами по карте, а действительно усваиваете каждый блок.</p>
+                </div>
+                <div class="focus-cell focus-cell-quote">
+                    <article class="quote-card">
+                        <span>Фокус не включается сам по себе — MindWave создает условия, в которых он становится естественным.</span>
+                    </article>
+                </div>
+                <div class="focus-cell focus-cell-text-bottom">
+                    <p>Дозируя подачу контента приложение помогает формировать устойчивые нейронные связи, превращая хаотичный поток данных в структурированную систему знаний.</p>
+                </div>
+                <div class="focus-cell focus-cell-side-bottom">
+                    <p>Приложение напоминает о необходимости повторения, присылает уведомления и позволяет настраивать длительность пауз и сложность текстов под себя.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="content price-section" id="price">
+            <h2>Прайс-лист</h2>
+            <div class="cards-row price-cards">
+                <article class="price-card">
+                    <div class="price-card-box">
+<h3>Лайт</h3>
+                    <img src="statics/crab-simple.png" alt="">
+                    <ul>
+                        <li>До 10 активных карт</li>
+                        <li>Ручное создание</li>
+                        <li>Базовая настройка</li>
+                        <li>Экспорт в PNG</li>
+                        <li>Архив до 5 карт</li>
+                    </ul>
+                    </div>
+                    <a href="#" class="buy-button price-button">Приобрести</a>
+                </article>
+                <article class="price-card">
+                    <div class="price-card-box">
+<h3>Плюс</h3>
+                    <img src="statics/crab-main.png" alt="">
+                    <ul>
+                        <li>До 30 активных карт</li>
+                        <li>Все темы оформления</li>
+                        <li>Экспорт в PNG и PDF</li>
+                        <li>Архив до 50 карт</li>
+                    </ul>
+                    </div>
+                    <a href="#" class="buy-button price-button">Приобрести</a>
+                </article>
+                <article class="price-card">
+                    <div class="price-card-box">
+<h3>Премиум</h3>
+                    <img src="statics/crab-study.png" alt="">
+                    <ul>
+                        <li>Безлимит карт</li>
+                        <li>Продвинутый ИИ</li>
+                        <li>Расширенные настройки тестов</li>
+                        <li>Безлимитный архив</li>
+                        <li>Приоритетная поддержка</li>
+                    </ul>
+                    </div>
+                    <a href="#" class="buy-button price-button">Приобрести</a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-left">
+                <a class="footer-logo" href="#top">MindWave</a>
+                <nav class="footer-menu">
+                    <a href="#about">О нас</a>
+                    <a href="#features">Преимущества</a>
+                    <a href="#use">Применение</a>
+                    <a href="#focus">Фокус</a>
+                    <a href="#price">Прайс</a>
+                </nav>
+            </div>
+            <div class="footer-right footer-contacts">
+                <a href="mailto:kasatici@gmail.com">kasatici@gmail.com</a>
+                <a href="#">Политика конфиденциальности</a>
+                <a href="#">Пользовательское соглашение</a>
+            </div>
+            <p class="copyright">© 2025 MindWave. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
